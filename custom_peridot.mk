@@ -10,13 +10,16 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit some common PixelOS stuff.
 $(call inherit-product, vendor/custom/config/common_full_phone.mk)
-TARGET_SCREEN_WIDTH := 1080
 
 # Inherit from peridot device
 $(call inherit-product, device/xiaomi/peridot/device.mk)
 
 # Inherit some goodies stuff
 $(call inherit-product, vendor/xiaomi/peridot-extra/config.mk)
+
+# Boot animation
+TARGET_SCREEN_WIDTH := 1220
+TARGET_SCREEN_HEIGHT := 2712
 
 # Quick Tap
 TARGET_SUPPORTS_QUICK_TAP := false
